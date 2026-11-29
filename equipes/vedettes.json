@@ -3,7 +3,7 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 30
+  "matchs": 29
  },
  {
   "slug": "falcons",
@@ -18,22 +18,22 @@
   "matchs": 18
  },
  {
-  "slug": "faze-clan",
-  "nom": "FaZe Clan",
-  "logo": "126927.webp",
-  "matchs": 17
- },
- {
   "slug": "gamerlegion",
   "nom": "GamerLegion",
   "logo": "137588.webp",
-  "matchs": 17
+  "matchs": 16
  },
  {
   "slug": "natus-vincere",
   "nom": "Natus Vincere",
   "logo": "1699.webp",
   "matchs": 16
+ },
+ {
+  "slug": "faze-clan",
+  "nom": "FaZe Clan",
+  "logo": "126927.webp",
+  "matchs": 15
  },
  {
   "slug": "g2-esports",
@@ -45,13 +45,13 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 14
+  "matchs": 13
  },
  {
   "slug": "aurora",
   "nom": "Aurora",
   "logo": "133882.webp",
-  "matchs": 13
+  "matchs": 12
  },
  {
   "slug": "crazy-raccoon",
