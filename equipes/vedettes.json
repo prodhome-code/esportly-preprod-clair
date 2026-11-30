@@ -12,6 +12,12 @@
   "matchs": 17
  },
  {
+  "slug": "natus-vincere",
+  "nom": "Natus Vincere",
+  "logo": "1699.webp",
+  "matchs": 17
+ },
+ {
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
@@ -21,12 +27,6 @@
   "slug": "gamerlegion",
   "nom": "GamerLegion",
   "logo": "137588.webp",
-  "matchs": 16
- },
- {
-  "slug": "natus-vincere",
-  "nom": "Natus Vincere",
-  "logo": "1699.webp",
   "matchs": 16
  },
  {
