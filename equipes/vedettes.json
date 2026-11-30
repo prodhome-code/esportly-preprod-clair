@@ -3,19 +3,19 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 30
+  "matchs": 26
  },
  {
   "slug": "falcons",
   "nom": "Falcons",
   "logo": "134476.webp",
-  "matchs": 18
+  "matchs": 17
  },
  {
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
-  "matchs": 18
+  "matchs": 17
  },
  {
   "slug": "gamerlegion",
@@ -39,13 +39,7 @@
   "slug": "g2-esports",
   "nom": "G2 Esports",
   "logo": "128538.webp",
-  "matchs": 15
- },
- {
-  "slug": "spirit",
-  "nom": "Spirit",
-  "logo": "124523.webp",
-  "matchs": 13
+  "matchs": 14
  },
  {
   "slug": "aurora",
@@ -54,9 +48,15 @@
   "matchs": 12
  },
  {
+  "slug": "spirit",
+  "nom": "Spirit",
+  "logo": "124523.webp",
+  "matchs": 12
+ },
+ {
   "slug": "crazy-raccoon",
   "nom": "Crazy Raccoon",
   "logo": "134817.webp",
-  "matchs": 12
+  "matchs": 11
  }
 ]
