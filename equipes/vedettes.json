@@ -3,13 +3,13 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 26
+  "matchs": 25
  },
  {
   "slug": "falcons",
   "nom": "Falcons",
   "logo": "134476.webp",
-  "matchs": 17
+  "matchs": 18
  },
  {
   "slug": "natus-vincere",
@@ -21,12 +21,6 @@
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
-  "matchs": 17
- },
- {
-  "slug": "gamerlegion",
-  "nom": "GamerLegion",
-  "logo": "137588.webp",
   "matchs": 16
  },
  {
@@ -42,6 +36,12 @@
   "matchs": 14
  },
  {
+  "slug": "gamerlegion",
+  "nom": "GamerLegion",
+  "logo": "137588.webp",
+  "matchs": 14
+ },
+ {
   "slug": "aurora",
   "nom": "Aurora",
   "logo": "133882.webp",
@@ -51,12 +51,12 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 12
+  "matchs": 11
  },
  {
   "slug": "crazy-raccoon",
   "nom": "Crazy Raccoon",
   "logo": "134817.webp",
-  "matchs": 11
+  "matchs": 10
  }
 ]
