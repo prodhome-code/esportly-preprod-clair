@@ -1,30 +1,30 @@
 {
   "call-of-duty": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "dota-2": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "honor-of-kings": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "league-of-legends": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "mobile-legends": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "overwatch-2": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "rainbow-six-siege": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": [
       {
         "channel": "Rainbow Six Esports",
@@ -47,11 +47,11 @@
     ]
   },
   "valorant": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   },
   "wild-rift": {
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-01",
     "videos": []
   }
 }
