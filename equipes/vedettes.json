@@ -3,7 +3,7 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 26
+  "matchs": 25
  },
  {
   "slug": "natus-vincere",
@@ -16,12 +16,6 @@
   "nom": "Falcons",
   "logo": "134476.webp",
   "matchs": 18
- },
- {
-  "slug": "t1",
-  "nom": "T1",
-  "logo": "128647.webp",
-  "matchs": 16
  },
  {
   "slug": "faze-clan",
@@ -42,6 +36,12 @@
   "matchs": 15
  },
  {
+  "slug": "t1",
+  "nom": "T1",
+  "logo": "128647.webp",
+  "matchs": 15
+ },
+ {
   "slug": "aurora",
   "nom": "Aurora",
   "logo": "133882.webp",
@@ -51,7 +51,7 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 13
+  "matchs": 12
  },
  {
   "slug": "nip",
