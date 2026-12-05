@@ -18,6 +18,12 @@
   "matchs": 18
  },
  {
+  "slug": "falcons",
+  "nom": "Falcons",
+  "logo": "134476.webp",
+  "matchs": 18
+ },
+ {
   "slug": "natus-vincere",
   "nom": "Natus Vincere",
   "logo": "1699.webp",
@@ -30,22 +36,16 @@
   "matchs": 18
  },
  {
-  "slug": "falcons",
-  "nom": "Falcons",
-  "logo": "134476.webp",
-  "matchs": 17
- },
- {
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
-  "matchs": 16
+  "matchs": 17
  },
  {
   "slug": "fnatic",
   "nom": "Fnatic",
   "logo": "126928.webp",
-  "matchs": 15
+  "matchs": 16
  },
  {
   "slug": "gamerlegion",
