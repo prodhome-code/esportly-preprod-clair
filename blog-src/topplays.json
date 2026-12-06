@@ -1,57 +1,45 @@
 {
   "call-of-duty": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "dota-2": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "honor-of-kings": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "league-of-legends": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "mobile-legends": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "overwatch-2": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "rainbow-six-siege": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": [
       {
         "channel": "Rainbow Six Esports",
         "id": "aw8WTSOoWx8",
         "published": "2026-11-15",
         "title": "Highlights: DarkZero Esports vs. FaZe Clan | BLAST R6 Osaka Major Grand Finals"
-      },
-      {
-        "channel": "Rainbow Six Esports",
-        "id": "HntlcqGjopU",
-        "published": "2026-11-14",
-        "title": "Highlights: Team Falcons vs. FaZe Clan - BLAST R6 Osaka Major | Playoffs - Day 2"
-      },
-      {
-        "channel": "Rainbow Six Esports",
-        "id": "eep61JHqyHw",
-        "published": "2026-11-14",
-        "title": "Best Moments of the Osaka Major Semifinals | Playoffs - Day 2"
       }
     ]
   },
   "valorant": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   },
   "wild-rift": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "videos": []
   }
 }
