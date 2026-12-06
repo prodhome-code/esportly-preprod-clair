@@ -3,13 +3,19 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 29
+  "matchs": 30
  },
  {
   "slug": "g2-esports",
   "nom": "G2 Esports",
   "logo": "128538.webp",
   "matchs": 22
+ },
+ {
+  "slug": "spirit",
+  "nom": "Spirit",
+  "logo": "124523.webp",
+  "matchs": 20
  },
  {
   "slug": "aurora",
@@ -21,12 +27,6 @@
   "slug": "natus-vincere",
   "nom": "Natus Vincere",
   "logo": "1699.webp",
-  "matchs": 19
- },
- {
-  "slug": "spirit",
-  "nom": "Spirit",
-  "logo": "124523.webp",
   "matchs": 19
  },
  {
@@ -54,9 +54,9 @@
   "matchs": 15
  },
  {
-  "slug": "gamerlegion",
-  "nom": "GamerLegion",
-  "logo": "137588.webp",
+  "slug": "zeta-division",
+  "nom": "ZETA DIVISION",
+  "logo": "",
   "matchs": 14
  }
 ]
