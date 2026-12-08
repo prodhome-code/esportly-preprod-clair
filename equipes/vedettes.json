@@ -3,7 +3,7 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 31
+  "matchs": 32
  },
  {
   "slug": "g2-esports",
@@ -15,7 +15,7 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 22
+  "matchs": 23
  },
  {
   "slug": "natus-vincere",
@@ -54,9 +54,9 @@
   "matchs": 16
  },
  {
-  "slug": "zeta-division",
-  "nom": "ZETA DIVISION",
-  "logo": "",
+  "slug": "team-vitality",
+  "nom": "Team Vitality",
+  "logo": "115.webp",
   "matchs": 15
  }
 ]
