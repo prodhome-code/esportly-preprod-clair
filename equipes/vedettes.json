@@ -48,15 +48,15 @@
   "matchs": 16
  },
  {
-  "slug": "t1",
-  "nom": "T1",
-  "logo": "128647.webp",
-  "matchs": 15
- },
- {
   "slug": "team-vitality",
   "nom": "Team Vitality",
   "logo": "115.webp",
+  "matchs": 16
+ },
+ {
+  "slug": "t1",
+  "nom": "T1",
+  "logo": "128647.webp",
   "matchs": 15
  }
 ]
