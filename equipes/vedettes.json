@@ -9,7 +9,7 @@
   "slug": "g2-esports",
   "nom": "G2 Esports",
   "logo": "128538.webp",
-  "matchs": 23
+  "matchs": 24
  },
  {
   "slug": "spirit",
@@ -30,16 +30,16 @@
   "matchs": 20
  },
  {
-  "slug": "falcons",
-  "nom": "Falcons",
-  "logo": "134476.webp",
-  "matchs": 17
- },
- {
   "slug": "fnatic",
   "nom": "Fnatic",
   "logo": "126928.webp",
   "matchs": 17
+ },
+ {
+  "slug": "falcons",
+  "nom": "Falcons",
+  "logo": "134476.webp",
+  "matchs": 16
  },
  {
   "slug": "nip",
@@ -51,7 +51,7 @@
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
-  "matchs": 16
+  "matchs": 15
  },
  {
   "slug": "team-vitality",
