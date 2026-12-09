@@ -3,19 +3,19 @@
   "slug": "team-liquid",
   "nom": "Team Liquid",
   "logo": "390.webp",
-  "matchs": 32
- },
- {
-  "slug": "g2-esports",
-  "nom": "G2 Esports",
-  "logo": "128538.webp",
-  "matchs": 24
+  "matchs": 30
  },
  {
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
   "matchs": 23
+ },
+ {
+  "slug": "g2-esports",
+  "nom": "G2 Esports",
+  "logo": "128538.webp",
+  "matchs": 22
  },
  {
   "slug": "natus-vincere",
@@ -36,12 +36,6 @@
   "matchs": 17
  },
  {
-  "slug": "falcons",
-  "nom": "Falcons",
-  "logo": "134476.webp",
-  "matchs": 16
- },
- {
   "slug": "nip",
   "nom": "NIP",
   "logo": "3218.webp",
@@ -52,6 +46,12 @@
   "nom": "Team Vitality",
   "logo": "115.webp",
   "matchs": 16
+ },
+ {
+  "slug": "falcons",
+  "nom": "Falcons",
+  "logo": "134476.webp",
+  "matchs": 15
  },
  {
   "slug": "gamerlegion",
