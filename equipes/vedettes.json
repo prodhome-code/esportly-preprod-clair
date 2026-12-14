@@ -1,62 +1,62 @@
 [
  {
+  "slug": "team-liquid",
+  "nom": "Team Liquid",
+  "logo": "390.webp",
+  "matchs": 32
+ },
+ {
+  "slug": "fnatic",
+  "nom": "Fnatic",
+  "logo": "126928.webp",
+  "matchs": 26
+ },
+ {
+  "slug": "g2-esports",
+  "nom": "G2 Esports",
+  "logo": "128538.webp",
+  "matchs": 26
+ },
+ {
+  "slug": "natus-vincere",
+  "nom": "Natus Vincere",
+  "logo": "1699.webp",
+  "matchs": 25
+ },
+ {
+  "slug": "spirit",
+  "nom": "Spirit",
+  "logo": "124523.webp",
+  "matchs": 21
+ },
+ {
+  "slug": "aurora",
+  "nom": "Aurora",
+  "logo": "133882.webp",
+  "matchs": 19
+ },
+ {
   "slug": "team-vitality",
   "nom": "Team Vitality",
   "logo": "115.webp",
   "matchs": 19
  },
  {
-  "slug": "furia",
-  "nom": "FURIA",
-  "logo": "124530.webp",
-  "matchs": 13
+  "slug": "nip",
+  "nom": "NIP",
+  "logo": "3218.webp",
+  "matchs": 16
  },
  {
-  "slug": "natus-vincere",
-  "nom": "Natus Vincere",
-  "logo": "1699.webp",
-  "matchs": 13
+  "slug": "team-yandex",
+  "nom": "Team Yandex",
+  "logo": "137073.webp",
+  "matchs": 16
  },
  {
-  "slug": "karmine-corp",
-  "nom": "Karmine Corp",
-  "logo": "134078.webp",
-  "matchs": 12
- },
- {
-  "slug": "fnatic",
-  "nom": "Fnatic",
-  "logo": "126928.webp",
-  "matchs": 8
- },
- {
-  "slug": "g2-esports",
-  "nom": "G2 Esports",
-  "logo": "128538.webp",
-  "matchs": 7
- },
- {
-  "slug": "t1",
-  "nom": "T1",
-  "logo": "128647.webp",
-  "matchs": 7
- },
- {
-  "slug": "loud",
-  "nom": "LOUD",
-  "logo": "128313.webp",
-  "matchs": 6
- },
- {
-  "slug": "mouz",
-  "nom": "MOUZ",
-  "logo": "3240.webp",
-  "matchs": 6
- },
- {
-  "slug": "nongshim-redforce",
-  "nom": "Nongshim RedForce",
-  "logo": "132692.webp",
-  "matchs": 6
+  "slug": "lgd-gaming",
+  "nom": "LGD Gaming",
+  "logo": "408.webp",
+  "matchs": 14
  }
 ]
