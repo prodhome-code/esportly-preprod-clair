@@ -6,16 +6,16 @@
   "matchs": 31
  },
  {
+  "slug": "fnatic",
+  "nom": "Fnatic",
+  "logo": "126928.webp",
+  "matchs": 26
+ },
+ {
   "slug": "g2-esports",
   "nom": "G2 Esports",
   "logo": "128538.webp",
   "matchs": 26
- },
- {
-  "slug": "fnatic",
-  "nom": "Fnatic",
-  "logo": "126928.webp",
-  "matchs": 25
  },
  {
   "slug": "natus-vincere",
