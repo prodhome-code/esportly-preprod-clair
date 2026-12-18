@@ -9,7 +9,7 @@
   "slug": "fnatic",
   "nom": "Fnatic",
   "logo": "126928.webp",
-  "matchs": 28
+  "matchs": 29
  },
  {
   "slug": "g2-esports",
@@ -33,25 +33,25 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 18
- },
- {
-  "slug": "aurora",
-  "nom": "Aurora",
-  "logo": "133882.webp",
-  "matchs": 16
- },
- {
-  "slug": "nip",
-  "nom": "NIP",
-  "logo": "3218.webp",
-  "matchs": 16
+  "matchs": 17
  },
  {
   "slug": "team-yandex",
   "nom": "Team Yandex",
   "logo": "137073.webp",
   "matchs": 16
+ },
+ {
+  "slug": "aurora",
+  "nom": "Aurora",
+  "logo": "133882.webp",
+  "matchs": 15
+ },
+ {
+  "slug": "nip",
+  "nom": "NIP",
+  "logo": "3218.webp",
+  "matchs": 15
  },
  {
   "slug": "t1",
