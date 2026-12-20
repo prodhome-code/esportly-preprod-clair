@@ -48,15 +48,15 @@
   "matchs": 15
  },
  {
-  "slug": "nip",
-  "nom": "NIP",
-  "logo": "3218.webp",
-  "matchs": 14
- },
- {
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
+  "matchs": 14
+ },
+ {
+  "slug": "xtreme-gaming",
+  "nom": "Xtreme Gaming",
+  "logo": "128329.webp",
   "matchs": 14
  }
 ]
