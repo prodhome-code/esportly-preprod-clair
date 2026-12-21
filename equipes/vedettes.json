@@ -1,14 +1,14 @@
 [
  {
-  "slug": "team-liquid",
-  "nom": "Team Liquid",
-  "logo": "390.webp",
-  "matchs": 33
- },
- {
   "slug": "fnatic",
   "nom": "Fnatic",
   "logo": "126928.webp",
+  "matchs": 32
+ },
+ {
+  "slug": "team-liquid",
+  "nom": "Team Liquid",
+  "logo": "390.webp",
   "matchs": 32
  },
  {
@@ -21,7 +21,7 @@
   "slug": "natus-vincere",
   "nom": "Natus Vincere",
   "logo": "1699.webp",
-  "matchs": 25
+  "matchs": 24
  },
  {
   "slug": "team-vitality",
@@ -33,12 +33,6 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 17
- },
- {
-  "slug": "team-yandex",
-  "nom": "Team Yandex",
-  "logo": "137073.webp",
   "matchs": 16
  },
  {
@@ -48,15 +42,21 @@
   "matchs": 15
  },
  {
+  "slug": "team-yandex",
+  "nom": "Team Yandex",
+  "logo": "137073.webp",
+  "matchs": 15
+ },
+ {
   "slug": "t1",
   "nom": "T1",
   "logo": "128647.webp",
-  "matchs": 15
+  "matchs": 14
  },
  {
   "slug": "xtreme-gaming",
   "nom": "Xtreme Gaming",
   "logo": "128329.webp",
-  "matchs": 15
+  "matchs": 14
  }
 ]
