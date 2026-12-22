@@ -21,7 +21,7 @@
   "slug": "natus-vincere",
   "nom": "Natus Vincere",
   "logo": "1699.webp",
-  "matchs": 24
+  "matchs": 23
  },
  {
   "slug": "team-vitality",
@@ -33,30 +33,30 @@
   "slug": "spirit",
   "nom": "Spirit",
   "logo": "124523.webp",
-  "matchs": 16
+  "matchs": 15
  },
  {
   "slug": "aurora",
   "nom": "Aurora",
   "logo": "133882.webp",
-  "matchs": 15
+  "matchs": 14
  },
  {
   "slug": "team-yandex",
   "nom": "Team Yandex",
   "logo": "137073.webp",
-  "matchs": 15
- },
- {
-  "slug": "t1",
-  "nom": "T1",
-  "logo": "128647.webp",
   "matchs": 14
  },
  {
-  "slug": "xtreme-gaming",
-  "nom": "Xtreme Gaming",
-  "logo": "128329.webp",
-  "matchs": 14
+  "slug": "karmine-corp",
+  "nom": "Karmine Corp",
+  "logo": "134078.webp",
+  "matchs": 13
+ },
+ {
+  "slug": "nip",
+  "nom": "NIP",
+  "logo": "3218.webp",
+  "matchs": 13
  }
 ]
