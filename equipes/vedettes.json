@@ -27,7 +27,7 @@
   "slug": "team-vitality",
   "nom": "Team Vitality",
   "logo": "115.webp",
-  "matchs": 20
+  "matchs": 21
  },
  {
   "slug": "spirit",
@@ -42,16 +42,16 @@
   "matchs": 14
  },
  {
+  "slug": "karmine-corp",
+  "nom": "Karmine Corp",
+  "logo": "134078.webp",
+  "matchs": 14
+ },
+ {
   "slug": "team-yandex",
   "nom": "Team Yandex",
   "logo": "137073.webp",
   "matchs": 14
- },
- {
-  "slug": "karmine-corp",
-  "nom": "Karmine Corp",
-  "logo": "134078.webp",
-  "matchs": 13
  },
  {
   "slug": "nip",
