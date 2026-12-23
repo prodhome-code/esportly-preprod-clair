@@ -15,7 +15,7 @@
   "slug": "g2-esports",
   "nom": "G2 Esports",
   "logo": "128538.webp",
-  "matchs": 27
+  "matchs": 28
  },
  {
   "slug": "natus-vincere",
@@ -36,12 +36,6 @@
   "matchs": 15
  },
  {
-  "slug": "aurora",
-  "nom": "Aurora",
-  "logo": "133882.webp",
-  "matchs": 14
- },
- {
   "slug": "karmine-corp",
   "nom": "Karmine Corp",
   "logo": "134078.webp",
@@ -52,6 +46,12 @@
   "nom": "Team Yandex",
   "logo": "137073.webp",
   "matchs": 14
+ },
+ {
+  "slug": "aurora",
+  "nom": "Aurora",
+  "logo": "133882.webp",
+  "matchs": 13
  },
  {
   "slug": "nip",
